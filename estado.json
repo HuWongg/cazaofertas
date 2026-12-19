@@ -1,0 +1,52 @@
+{
+ "generado": 1797690619,
+ "ciclo": 17993,
+ "catalogo": 323956,
+ "por_tienda": {
+  "falabella": 115795,
+  "paris": 113244,
+  "ripley": 94917
+ },
+ "tiendas": {
+  "falabella": {
+   "ok": true,
+   "productos": 3292,
+   "peticiones": 64,
+   "errores": 0,
+   "detalle_errores": [],
+   "segundos": 152,
+   "pendientes_barrido": 137,
+   "ts": 1797690619,
+   "ultimo_ok": 1797690619,
+   "barrido": 1797690090
+  },
+  "ripley": {
+   "ok": true,
+   "productos": 3903,
+   "peticiones": 78,
+   "errores": 0,
+   "detalle_errores": [],
+   "segundos": 150,
+   "pendientes_barrido": 5,
+   "ts": 1797690619,
+   "ultimo_ok": 1797690619,
+   "barrido": 1797689755
+  },
+  "paris": {
+   "ok": true,
+   "productos": 9307,
+   "peticiones": 97,
+   "errores": 0,
+   "detalle_errores": [],
+   "segundos": 151,
+   "pendientes_barrido": 161,
+   "ts": 1797690619,
+   "ultimo_ok": 1797690619,
+   "barrido": 1797690550
+  }
+ },
+ "alertas_enviadas": 0,
+ "canal_alertas": false,
+ "verificados_solotodo": 334,
+ "segundos_por_ciclo": 150
+}
