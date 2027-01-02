@@ -1,0 +1,57 @@
+{
+ "generado": 1798922916,
+ "ciclo": 22337,
+ "catalogo": 298482,
+ "por_tienda": {
+  "falabella": 101051,
+  "paris": 114881,
+  "ripley": 82550
+ },
+ "tiendas": {
+  "falabella": {
+   "ok": true,
+   "productos": 3929,
+   "peticiones": 78,
+   "errores": 0,
+   "detalle_errores": [],
+   "segundos": 152,
+   "pendientes_barrido": 131,
+   "ts": 1798922916,
+   "ultimo_ok": 1798922916,
+   "barrido": 1798922351
+  },
+  "ripley": {
+   "ok": false,
+   "productos": 0,
+   "peticiones": 5,
+   "errores": 5,
+   "detalle_errores": [
+    "comput_acion p39: HTTP 404 en https://api.ripley.com/experience/retail/web/api-findability-orchestrator/v1/auth: {\"fault\":{\"faultstring\":\"Unable to identify proxy for host: chile and url: \\/experience\\/retail\\/web\\/api-findability-or",
+    "celulares_tecno p39: HTTP 404 en https://api.ripley.com/experience/retail/web/api-findability-orchestrator/v1/auth: {\"fault\":{\"faultstring\":\"Unable to identify proxy for host: chile and url: \\/experience\\/retail\\/web\\/api-findability-or",
+    "electro_e p39: HTTP 404 en https://api.ripley.com/experience/retail/web/api-findability-orchestrator/v1/auth: {\"fault\":{\"faultstring\":\"Unable to identify proxy for host: chile and url: \\/experience\\/retail\\/web\\/api-findability-or",
+    "zapatos_zapatillas p39: HTTP 404 en https://api.ripley.com/experience/retail/web/api-findability-orchestrator/v1/auth: {\"fault\":{\"faultstring\":\"Unable to identify proxy for host: chile and url: \\/experience\\/retail\\/web\\/api-findability-or"
+   ],
+   "segundos": 7,
+   "pendientes_barrido": 8,
+   "ts": 1798922916,
+   "ultimo_ok": 1798506622,
+   "barrido": 1798860517
+  },
+  "paris": {
+   "ok": true,
+   "productos": 9486,
+   "peticiones": 98,
+   "errores": 0,
+   "detalle_errores": [],
+   "segundos": 150,
+   "pendientes_barrido": 46,
+   "ts": 1798922916,
+   "ultimo_ok": 1798922916,
+   "barrido": 1798922386
+  }
+ },
+ "alertas_enviadas": 0,
+ "canal_alertas": false,
+ "verificados_solotodo": 297,
+ "segundos_por_ciclo": 150
+}
